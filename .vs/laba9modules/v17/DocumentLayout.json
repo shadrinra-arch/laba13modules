@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\sharaGO\\laba13modules\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|d:\\sharago\\laba13modules\\phonebookdbshadrin2307e1context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|solutionrelative:phonebookdbshadrin2307e1context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|d:\\sharago\\laba13modules\\contactslaba12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|solutionrelative:contactslaba12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|d:\\sharago\\laba13modules\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|solutionrelative:contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|d:\\sharago\\laba13modules\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|solutionrelative:mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|d:\\sharago\\laba13modules\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|d:\\sharago\\laba13modules\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|d:\\sharago\\laba13modules\\idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|solutionrelative:idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|d:\\sharago\\laba13modules\\dialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|solutionrelative:dialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|d:\\sharago\\laba13modules\\laba9modules.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FB780C5C-7512-4032-B8D9-8394E90E17B8}|laba9modules.csproj|solutionrelative:laba9modules.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactsLaba12.cs",
+              "DocumentMoniker": "D:\\sharaGO\\laba13modules\\ContactsLaba12.cs",
+              "RelativeDocumentMoniker": "ContactsLaba12.cs",
+              "ToolTip": "D:\\sharaGO\\laba13modules\\ContactsLaba12.cs",
+              "RelativeToolTip": "ContactsLaba12.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T14:56:20.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\sharaGO\\laba13modules\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\sharaGO\\laba13modules\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T14:53:29.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "D:\\sharaGO\\laba13modules\\Contact.cs",
+              "RelativeDocumentMoniker": "Contact.cs",
+              "ToolTip": "D:\\sharaGO\\laba13modules\\Contact.cs",
+              "RelativeToolTip": "Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T14:52:59.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DialogService.cs",
+              "DocumentMoniker": "D:\\sharaGO\\laba13modules\\DialogService.cs",
+              "RelativeDocumentMoniker": "DialogService.cs",
+              "ToolTip": "D:\\sharaGO\\laba13modules\\DialogService.cs",
+              "RelativeToolTip": "DialogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T14:08:57.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IDialogService.cs",
+              "DocumentMoniker": "D:\\sharaGO\\laba13modules\\IDialogService.cs",
+              "RelativeDocumentMoniker": "IDialogService.cs",
+              "ToolTip": "D:\\sharaGO\\laba13modules\\IDialogService.cs",
+              "RelativeToolTip": "IDialogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T14:06:57.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\sharaGO\\laba13modules\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "D:\\sharaGO\\laba13modules\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:38:58.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PhoneBookDbShadrin2307e1Context.cs",
+              "DocumentMoniker": "D:\\sharaGO\\laba13modules\\PhoneBookDbShadrin2307e1Context.cs",
+              "RelativeDocumentMoniker": "PhoneBookDbShadrin2307e1Context.cs",
+              "ToolTip": "D:\\sharaGO\\laba13modules\\PhoneBookDbShadrin2307e1Context.cs",
+              "RelativeToolTip": "PhoneBookDbShadrin2307e1Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:36:41.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "laba9modules.csproj",
+              "DocumentMoniker": "D:\\sharaGO\\laba13modules\\laba9modules.csproj",
+              "RelativeDocumentMoniker": "laba9modules.csproj",
+              "ToolTip": "D:\\sharaGO\\laba13modules\\laba9modules.csproj",
+              "RelativeToolTip": "laba9modules.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T04:11:39.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\sharaGO\\laba13modules\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "MainViewModel.cs",
+              "ToolTip": "D:\\sharaGO\\laba13modules\\MainViewModel.cs",
+              "RelativeToolTip": "MainViewModel.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:30:04.765Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
